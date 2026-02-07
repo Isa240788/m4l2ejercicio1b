@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: linear-gradient(to top, #AEAFCE,  #FEEBE5);
+    height: 100vh;
+    overflow: hidden;
+}
+
+.input-box{
+    width: 450px;
+    height: 300px;
+    background: #fff;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.5);
+}
+
+.input-box_title{
+    text-align: center;
+    font-size: 24px;
+    padding: 20px 0;
+    border-bottom: 1px solid silver;
+    letter-spacing: 2px;
+}
+
+.input-box_label{
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+.input-box_num{
+    margin: 25px 0;
+    padding: 8px 10px;
+    width: 45%;
+    margin-left: 5px;
+    border: 2px solid #a4b0b5;
+    border-radius: 5px;
+    -moz-appearance: textfield;
+    -webkit-appearance: textfield;
+    appearance: textfield;
+}
+
+.input-box_num:hover{
+    border: 2px solid #00b3ff;
+}
+
+.input-box_num::-webkit-inner-spin-button,
+.input-box_num::-webkit-outer-spin-button{
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+.input-box_btn{
+    width: 35%;
+    height: 40px;
+    background: #00b3ff;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    margin-left: 31%;
+    margin-bottom: 15px;
+    border: 1px solid;
+    border-radius: 8px;
+    outline: none;
+    cursor: pointer;
+}
+
+.input-box_btn:hover{
+    background: #fff;
+    color:  #00b3ff;
+    transition: .5s;
+}
+
+.txt{
+    text-align: center;
+    margin: 5px;
+    font-size: 12px;
+}
+
+.para{
+    text-align: center;
+    padding-bottom: 10px;
+    font-size: 20px;
+    color: #4e5079;
+}
